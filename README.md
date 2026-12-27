@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @vishwizard
-- 👀 I’m interested in New Age Technologies
-- 🌱 I’m currently learning Full Stack Development
+- 👀 I’m currently a Technology Apprentice at Morgan Stanley
+- 🌱 I’m learning Full Stack Development in java
 - 💞️ I’m looking to collaborate on Artificial Intelligence and Cyber Security
 - 📫 How to reach me is through my E-mail : deyamrit959@gmail.com
 - 😄 Pronouns: He/Him
